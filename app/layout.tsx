@@ -1,19 +1,27 @@
 import "./globals.css";
+import "@fortawesome/fontawesome-svg-core/styles.css";
+import { config } from "@fortawesome/fontawesome-svg-core";
+
+config.autoAddCss = false;
 import { ReactNode } from "react";
 import type { Metadata } from "next";
-import { Syne } from "next/font/google";
+import { Space_Grotesk, JetBrains_Mono, DM_Serif_Display } from "next/font/google";
 import { Analytics } from "@vercel/analytics/react";
 
-const syne = Syne({
+const sans = Space_Grotesk({ subsets: ["latin"], variable: "--font-sans" });
+const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-mono" });
+const serif = DM_Serif_Display({
   subsets: ["latin"],
-  display: "block",
-  weight: ["400", "500", "600", "700", "800"],
+  weight: "400",
+  style: ["normal", "italic"],
+  variable: "--font-serif",
 });
 
 export const metadata: Metadata = {
-  title: "Mohit Chandel — Full Stack Blockchain Engineer",
+  metadataBase: new URL("https://www.mohitchandel.in"),
+  title: "Mohit Chandel | CTO at TourPublish, full-stack developer",
   description:
-    "Full Stack Blockchain Engineer, currently at India. Focused on DAps and experiences, working remotely.",
+      "Full-stack developer and CTO at TourPublish. I build and run MarklyKit, LadderOwl and Solo Female Travel Hub.",
   generator: "Next.js",
   applicationName: "Mohit Chandel",
   keywords: [
@@ -23,7 +31,13 @@ export const metadata: Metadata = {
     "frontend",
     "react",
     "frontend developer",
-    "blockchain developer",
+    "full stack developer",
+    "CTO",
+    "TourPublish",
+    "MarklyKit",
+    "LadderOwl",
+    "SaaS",
+    "next.js developer",
     "smart contracts",
     "solidity",
     "web3",
@@ -44,31 +58,31 @@ export const metadata: Metadata = {
   ],
   colorScheme: "dark",
   openGraph: {
-    title: "Mohit Chandel — Frontend Engineer",
+    title: "Mohit Chandel | CTO at TourPublish",
     description:
-      "Frontend Engineer and Web Designer, currently at Kora. Focused on interfaces and experiences, working remotely from Lagos, Nigeria.",
+      "Full-stack developer and CTO at TourPublish. I build and run MarklyKit, LadderOwl and Solo Female Travel Hub.",
     url: "https://www.mohitchandel.in/",
     siteName: "www.mohitchandel.in",
     images: [
       {
-        url: "https://media.licdn.com/dms/image/v2/D4E16AQEEUjOhQQhusQ/profile-displaybackgroundimage-shrink_350_1400/profile-displaybackgroundimage-shrink_350_1400/0/1713422779306?e=1730332800&v=beta&t=BmJCjmLijOVPSQ3PMzen2xe8f-a5yxhS-RS5s6K1Nhc",
-        width: 1200,
-        height: 630,
-        alt: "Mohit Chandel — Frontend Engineer",
+        url: "/profile.png",
+        width: 900,
+        height: 1200,
+        alt: "Mohit Chandel",
       },
     ],
     locale: "en-US",
     type: "website",
   },
   twitter: {
-    card: "summary_large_image",
-    title: "Full Stack Blockchain Engineer",
+    card: "summary",
+    title: "Mohit Chandel | CTO at TourPublish",
     description:
-      "Full Stack Blockchain Engineer, currently at India. Focused on DAps and experiences, working remotely.",
+      "Full-stack developer and CTO at TourPublish. I build and run MarklyKit, LadderOwl and Solo Female Travel Hub.",
     creator: "mohitchandel",
     creatorId: "1243720976552144897",
     images: [
-      "https://media.licdn.com/dms/image/v2/D4E16AQEEUjOhQQhusQ/profile-displaybackgroundimage-shrink_350_1400/profile-displaybackgroundimage-shrink_350_1400/0/1713422779306?e=1730332800&v=beta&t=BmJCjmLijOVPSQ3PMzen2xe8f-a5yxhS-RS5s6K1Nhc",
+      "/profile.png",
     ],
   },
   robots: {
@@ -95,7 +109,7 @@ export default function RootLayout({ children }: RootLayoutProps) {
   return (
     <html lang="en">
       <body
-        className={`${syne.className} scroll-smooth scrollbar-thin scrollbar-track-[#0E1016] scrollbar-thumb-[#212531]`}
+        className={`${sans.variable} ${mono.variable} ${serif.variable} bg-[#0b0b0d] font-sans text-[#f3efe9] antialiased`}
       >
         {children}
         <Analytics />

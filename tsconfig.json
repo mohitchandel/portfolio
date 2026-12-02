@@ -1,6 +1,10 @@
 {
   "compilerOptions": {
-    "lib": ["dom", "dom.iterable", "esnext"],
+    "lib": [
+      "dom",
+      "dom.iterable",
+      "esnext"
+    ],
     "allowJs": true,
     "skipLibCheck": true,
     "strict": true,
@@ -25,7 +29,10 @@
     "**/*.ts",
     "**/*.tsx",
     "app/work-section/projectDetails.ts",
-    "app/animations/PreLoader/loader.js"
+    "app/animations/PreLoader/loader.js",
+    "/Users/mohit/Documents/portfolio/.next/types/**/*.ts"
   ],
-  "exclude": ["node_modules"]
+  "exclude": [
+    "node_modules"
+  ]
 }
