@@ -1,6 +1,9 @@
 export const reviewDetails = [
   {
     name: "Guillaume Duhan",
+    // Must stay word for word from the full testimonial below.
+    excerpt:
+      "I watched him grow from a junior developer into a highly skilled and versatile full-stack engineer",
     role: "CTO",
     company: "managed Mohit directly",
     testimonial:
@@ -8,6 +11,9 @@ export const reviewDetails = [
   },
   {
     name: "Jay Madrigal",
+    // Must stay word for word from the full testimonial below.
+    excerpt:
+      "Mohit quickly understands the task at hand and efficiently executes project requirements.",
     role: "E-commerce and product technology",
     company: "client",
     testimonial:
@@ -15,6 +21,9 @@ export const reviewDetails = [
   },
   {
     name: "Aleksi Löytynoja",
+    // Must stay word for word from the full testimonial below.
+    excerpt:
+      "He's a hard-working professional and performed well in a remote-first environment.",
     role: "Co-Founder and CEO",
     company: "Kleoverse",
     testimonial:
@@ -22,6 +31,9 @@ export const reviewDetails = [
   },
   {
     name: "Vanglog Zimmer",
+    // Must stay word for word from the full testimonial below.
+    excerpt:
+      "He delivered top-notch work with impressive speed.",
     role: "Co-Founder",
     company: "Super Space Labs",
     testimonial:

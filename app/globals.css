@@ -2,17 +2,96 @@
 @tailwind components;
 @tailwind utilities;
 
+html,
+body {
+  background: #000;
+}
+
 html {
   scroll-behavior: smooth;
 }
 
-body {
-  overscroll-behavior: none;
+::selection {
+  background: #111;
+  color: #fff;
 }
 
-::selection {
-  background: #ff7a45;
-  color: #0b0b0d;
+:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+
+@layer components {
+  .shell {
+    @apply mx-auto w-full max-w-[1440px] px-5 md:px-10 xl:px-14;
+  }
+
+  .display {
+    @apply font-display font-semibold tracking-[-0.045em];
+    font-stretch: 104%;
+  }
+
+  .btn {
+    @apply inline-flex h-12 items-center justify-center gap-2 whitespace-nowrap rounded-full px-6 text-[15px] font-medium transition duration-200 hover:-translate-y-px;
+  }
+
+  /* The studio backdrop is close to the page grey, so faded edges make it disappear. */
+  .portrait {
+    clip-path: inset(0 2px); /* hides the sub-pixel seam at the mask edge */
+    --oval: radial-gradient(
+      ellipse 51% 84% at 50% 45%,
+      #000 58%,
+      rgba(0, 0, 0, 0.86) 68%,
+      rgba(0, 0, 0, 0.5) 80%,
+      rgba(0, 0, 0, 0.16) 91%,
+      transparent 100%
+    );
+    --top: linear-gradient(transparent, #000 5%);
+    -webkit-mask-image: var(--oval), var(--top);
+    mask-image: var(--oval), var(--top);
+    -webkit-mask-composite: source-in;
+    mask-composite: intersect;
+  }
+
+  .line {
+    @apply block overflow-hidden pb-[0.12em] -mb-[0.12em];
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .line > span {
+    display: block;
+    animation: line-up 1s cubic-bezier(0.16, 1, 0.3, 1) backwards;
+  }
+
+  .rise {
+    animation: rise 0.8s cubic-bezier(0.16, 1, 0.3, 1) backwards;
+  }
+
+  .develop {
+    animation: develop 1.2s cubic-bezier(0.16, 1, 0.3, 1) backwards;
+  }
+}
+
+@keyframes line-up {
+  from {
+    transform: translateY(110%);
+  }
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+}
+
+@keyframes develop {
+  from {
+    opacity: 0;
+    filter: blur(14px);
+    transform: translateY(36px);
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

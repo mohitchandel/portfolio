@@ -1,7 +1,7 @@
 import { StaticImageData } from "next/image";
-import marklykit from "../../public/projects/marklykit.png";
-import ladderowl from "../../public/projects/ladderowl.png";
-import solo from "../../public/projects/solofemaletravelhub.jpg";
+import marklykit from "../../public/projects/marklykit.jpg";
+import ladderowl from "../../public/projects/ladderowl.jpg";
+import solo from "../../public/projects/solo.jpg";
 
 export type Project = {
   name: string;
