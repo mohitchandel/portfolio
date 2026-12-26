@@ -1,20 +1,14 @@
 import "./globals.css";
-import "@fortawesome/fontawesome-svg-core/styles.css";
-import { config } from "@fortawesome/fontawesome-svg-core";
-
-config.autoAddCss = false;
 import { ReactNode } from "react";
 import type { Metadata } from "next";
-import { Space_Grotesk, JetBrains_Mono, DM_Serif_Display } from "next/font/google";
+import { Archivo, Inter_Tight } from "next/font/google";
 import { Analytics } from "@vercel/analytics/react";
 
-const sans = Space_Grotesk({ subsets: ["latin"], variable: "--font-sans" });
-const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-mono" });
-const serif = DM_Serif_Display({
+const sans = Inter_Tight({ subsets: ["latin"], variable: "--font-sans" });
+const display = Archivo({
   subsets: ["latin"],
-  weight: "400",
-  style: ["normal", "italic"],
-  variable: "--font-serif",
+  axes: ["wdth"],
+  variable: "--font-display",
 });
 
 export const metadata: Metadata = {
@@ -56,7 +50,6 @@ export const metadata: Metadata = {
     "frontend developer portfolio",
     "creative developer portfolio",
   ],
-  colorScheme: "dark",
   openGraph: {
     title: "Mohit Chandel | CTO at TourPublish",
     description:
@@ -109,7 +102,7 @@ export default function RootLayout({ children }: RootLayoutProps) {
   return (
     <html lang="en">
       <body
-        className={`${sans.variable} ${mono.variable} ${serif.variable} bg-[#0b0b0d] font-sans text-[#f3efe9] antialiased`}
+        className={`${sans.variable} ${display.variable} bg-black font-sans text-[#f4f4f4] antialiased`}
       >
         {children}
         <Analytics />

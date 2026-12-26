@@ -5,8 +5,11 @@ module.exports = {
     extend: {
       fontFamily: {
         sans: ["var(--font-sans)", "system-ui", "sans-serif"],
-        mono: ["var(--font-mono)", "monospace"],
-        serif: ["var(--font-serif)", "serif"],
+        display: ["var(--font-display)", "system-ui", "sans-serif"],
+      },
+      colors: {
+        paper: "#cfcfcf",
+        ink: "#111111",
       },
     },
   },
