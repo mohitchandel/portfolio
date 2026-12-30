@@ -5,7 +5,7 @@ import { projects } from "../data/projects";
 const Work = () => (
   <section id="work" className="shell scroll-mt-24 pb-24 md:pb-40">
     <h2 className="display mb-10 text-[44px] leading-[0.95] md:mb-14 md:text-[88px]">
-      Three products,
+      Four products,
       <br />
       one developer
     </h2>

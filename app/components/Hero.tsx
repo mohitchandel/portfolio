@@ -21,7 +21,7 @@ const Hero = () => (
       <div className="mt-6 flex items-end justify-between lg:mt-0">
         <div className="rise lg:w-[236px] xl:w-[290px]" style={{ animationDelay: "300ms" }}>
           <p className="max-w-[34ch] text-[17px] leading-[1.45] lg:text-[16px]">
-            I&rsquo;m CTO at TourPublish. I also build and maintain three live
+            I&rsquo;m CTO at TourPublish. I also build and maintain four live
             products of my own, by myself, from India.
           </p>
           <div className="mt-6 flex gap-2">

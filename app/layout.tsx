@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://www.mohitchandel.in"),
   title: "Mohit Chandel | CTO at TourPublish, full-stack developer",
   description:
-      "Full-stack developer and CTO at TourPublish. I build and run MarklyKit, LadderOwl and Solo Female Travel Hub.",
+      "Full-stack developer and CTO at TourPublish. I build and run MarklyKit, LadderOwl, Solo Female Travel Hub and FloatSites.",
   generator: "Next.js",
   applicationName: "Mohit Chandel",
   keywords: [
@@ -30,6 +30,7 @@ export const metadata: Metadata = {
     "TourPublish",
     "MarklyKit",
     "LadderOwl",
+    "FloatSites",
     "SaaS",
     "next.js developer",
     "smart contracts",
@@ -53,7 +54,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Mohit Chandel | CTO at TourPublish",
     description:
-      "Full-stack developer and CTO at TourPublish. I build and run MarklyKit, LadderOwl and Solo Female Travel Hub.",
+      "Full-stack developer and CTO at TourPublish. I build and run MarklyKit, LadderOwl, Solo Female Travel Hub and FloatSites.",
     url: "https://www.mohitchandel.in/",
     siteName: "www.mohitchandel.in",
     images: [
@@ -71,7 +72,7 @@ export const metadata: Metadata = {
     card: "summary",
     title: "Mohit Chandel | CTO at TourPublish",
     description:
-      "Full-stack developer and CTO at TourPublish. I build and run MarklyKit, LadderOwl and Solo Female Travel Hub.",
+      "Full-stack developer and CTO at TourPublish. I build and run MarklyKit, LadderOwl, Solo Female Travel Hub and FloatSites.",
     creator: "mohitchandel",
     creatorId: "1243720976552144897",
     images: [

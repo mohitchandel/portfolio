@@ -2,6 +2,7 @@ import { StaticImageData } from "next/image";
 import marklykit from "../../public/projects/marklykit.jpg";
 import ladderowl from "../../public/projects/ladderowl.jpg";
 import solo from "../../public/projects/solo.jpg";
+import floatsites from "../../public/projects/floatsites.jpg";
 
 export type Project = {
   name: string;
@@ -35,5 +36,13 @@ export const projects: Project[] = [
       "Guided tours picked for women who travel alone. Each listing shows the price per person, real reviews and the cancellation terms before you book, along with a Solo score from 0 to 100. Bookings run on TourPublish.",
     tags: ["Next.js", "TourPublish"],
     image: solo,
+  },
+  {
+    name: "FloatSites",
+    url: "https://floatsites.app",
+    description:
+      "3D website templates made with Blender. Pick one, paste its prompt into an AI coding tool like Claude or Cursor, and it builds the page. Then swap in your own product through Blender MCP. New templates are added every week.",
+    tags: ["3D templates", "Blender", "AI prompts"],
+    image: floatsites,
   },
 ];
